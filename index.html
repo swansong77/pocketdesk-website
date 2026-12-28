@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PocketDesk — Private Remote Desktop Over LAN &amp; Tailscale</title>
+  <meta name="description" content="Open-source, zero-backend remote desktop for Windows, macOS, and Linux. Direct WebRTC streaming, mutual Ed25519 pinning, smart letterbox panels, and remote Wake-on-LAN—no relays, accounts, or fees." />
+  <meta name="theme-color" content="#07080b" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="PocketDesk — Your PCs, everywhere—directly device to device." />
+  <meta property="og:description" content="Private, zero-backend remote desktop for Windows, macOS, and Linux across home LAN and Tailscale. Open source under MIT." />
+  <meta property="og:image" content="https://swansong77.github.io/pocketdesk-website/assets/og-card.png" />
+  <meta property="og:url" content="https://swansong77.github.io/pocketdesk-website/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PocketDesk — Private Remote Desktop" />
+  <meta name="twitter:description" content="Direct device-to-device remote desktop over LAN &amp; Tailscale. Zero cloud, zero telemetry." />
+  <meta name="twitter:image" content="https://swansong77.github.io/pocketdesk-website/assets/og-card.png" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="#top">
+        <img src="assets/icon.png" width="34" height="34" alt="PocketDesk logo" />
+        <span>PocketDesk</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#showcase">Showcase</a>
+        <a href="#compare">Why PocketDesk</a>
+        <a href="#security">Security</a>
+        <a href="#features">Features</a>
+        <a href="#setup">Setup</a>
+        <a href="#downloads">Downloads</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-ghost btn-sm" href="https://github.com/swansong77/pocketdesk">GitHub</a>
+        <a class="btn btn-primary btn-sm" href="#downloads">Download</a>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile">
+      <a href="#showcase">Showcase</a>
+      <a href="#compare">Why PocketDesk</a>
+      <a href="#security">Security</a>
+      <a href="#features">Features</a>
+      <a href="#setup">Setup</a>
+      <a href="#downloads">Downloads</a>
+      <a href="#faq">FAQ</a>
+      <a href="https://github.com/swansong77/pocketdesk">GitHub Repository</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section id="top" class="container hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> Open Source · Zero Cloud · MIT License</div>
+        <h1>Your PCs, everywhere.<span>Directly device to device.</span></h1>
+        <p class="hero-lead">
+          Stream and control your Windows, macOS, and Linux desktops from phones, tablets, or laptops over home LAN and Tailscale—with hardware video encoding, pinned Ed25519 security, and no relays or subscriptions.
+        </p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary btn-lg" href="#setup">Start 2-Minute Setup</a>
+          <a class="btn btn-lg" href="#downloads">Download Latest</a>
+        </div>
+        <div class="trust-strip">
+          <span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            Mutual Ed25519 Pinning
+          </span>
+          <span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            &lt; 60 ms LAN Target
+          </span>
+          <span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg>
+            No Accounts or Telemetry
+          </span>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-glow"></div>
+        <div class="phone-stack">
+          <div class="device-frame phone-back">
+            <img src="assets/home-screen.png" alt="" width="390" height="844" />
+          </div>
+          <div class="device-frame phone-front">
+            <img src="assets/session-portrait.png" alt="" width="390" height="844" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- METRIC STRIP -->
+    <div class="metric-band">
+      <div class="container metric-grid">
+        <div class="metric"><strong>0</strong><span>Vendor relays, accounts, or trackers</span></div>
+        <div class="metric"><strong>5</strong><span>Client platforms: mobile &amp; desktop</span></div>
+        <div class="metric"><strong>4×</strong><span>Simultaneous PCs in 2×2 split screen</span></div>
+        <div class="metric"><strong>100%</strong><span>MIT licensed · SHA-256 checksums</span></div>
+      </div>
+    </div>
+
+    <!-- INTERACTIVE APP SHOWCASE -->
+    <section id="showcase" class="container section">
+      <div class="section-header center">
+        <div class="kicker">Product Showcase</div>
+        <h2>Built for every screen you carry</h2>
+        <p class="section-sub">PocketDesk never stretches or crops your desktop. Extra black-bar space turns into real trackpad, scroll, shortcut, and zoom tools.</p>
+      </div>
+
+      <div class="showcase-shell">
+        <div id="showcase-tabs" class="pill-tabs" role="tablist" aria-label="App screenshots">
+          <button class="pill-tab" role="tab" aria-selected="true" aria-controls="shot-portrait" tabindex="0">Phone Letterbox</button>
+          <button class="pill-tab" role="tab" aria-selected="false" aria-controls="shot-home" tabindex="-1">Home &amp; Wake</button>
+          <button class="pill-tab" role="tab" aria-selected="false" aria-controls="shot-landscape" tabindex="-1">Landscape Pillar-Box</button>
+          <button class="pill-tab" role="tab" aria-selected="false" aria-controls="shot-foldable" tabindex="-1">Foldable Dual-PC</button>
+          <button class="pill-tab" role="tab" aria-selected="false" aria-controls="shot-grid" tabindex="-1">2×2 Tablet Grid</button>
+        </div>
+
+        <div id="shot-portrait" class="showcase-panel active" role="tabpanel">
+          <div class="showcase-stage">
+            <button class="showcase-btn" type="button" aria-label="Zoom Phone Letterbox screenshot">
+              <img src="assets/session-portrait.png" alt="Portrait phone remote session with desktop video on top, trackpad, scroll strip, shortcut grid, media controls, zoom slider, and floating dock." />
+            </button>
+          </div>
+          <div class="showcase-meta">
+            <h3>Smart Letterbox Panels</h3>
+            <p>On tall phones, PocketDesk aligns your 16:9 desktop cleanly and fills unused space below with ergonomic, one-thumb controls.</p>
+            <ul class="check-list">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Multi-touch trackpad &amp; precision scroll strip</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Customizable shortcut grid &amp; media controls</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Top/bottom movable dock with auto-hide</li>
+            </ul>
+          </div>
+        </div>
+
+        <div id="shot-home" class="showcase-panel" role="tabpanel">
+          <div class="showcase-stage">
+            <button class="showcase-btn" type="button" aria-label="Zoom Home screen screenshot">
+              <img src="assets/home-screen.png" alt="PocketDesk Home screen listing paired Windows, Linux, and macOS PCs across LAN and Tailscale with Wake PC status." />
+            </button>
+          </div>
+          <div class="showcase-meta">
+            <h3>Unified LAN &amp; Tailscale Home</h3>
+            <p>See online status, routing path (LAN Direct vs Tailscale), host version badges, and Wake-on-LAN readiness at a glance.</p>
+            <ul class="check-list">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Concurrent LAN + Tailscale probing &amp; fallback</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>One-tap Wake PC with live polling &amp; auto-connect</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Opt-in Face ID / biometric gate on app open</li>
+            </ul>
+          </div>
+        </div>
+
+        <div id="shot-landscape" class="showcase-panel" role="tabpanel">
+          <div class="showcase-stage">
+            <button class="showcase-btn" type="button" aria-label="Zoom Landscape screenshot">
+              <img src="assets/session-landscape.png" alt="Landscape remote session with pillar-box side trackpad, vertical scroll strip, shortcut grid, and bottom floating dock." />
+            </button>
+          </div>
+          <div class="showcase-meta">
+            <h3>Landscape Pillar-Box Layout</h3>
+            <p>Rotate your phone or tablet and tool panels automatically reflow to the side—keeping the full desktop height crisp and unobstructed.</p>
+            <ul class="check-list">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Remembers dock edge per device &amp; orientation</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Vertical mouse wheel scrolls host windows cleanly</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>2-finger pinch-to-zoom &amp; fit toggle anytime</li>
+            </ul>
+          </div>
+        </div>
+
+        <div id="shot-foldable" class="showcase-panel" role="tabpanel">
+          <div class="showcase-stage">
+            <button class="showcase-btn" type="button" aria-label="Zoom Foldable Dual-PC screenshot">
+              <img src="assets/foldable-split.png" alt="Foldable screen displaying two remote PCs side by side with active focus highlight." />
+            </button>
+          </div>
+          <div class="showcase-meta">
+            <h3>Foldable Dual-PC Split</h3>
+            <p>Control your Windows workstation and Mac side by side. Tap either pane to route keyboard &amp; mouse input immediately.</p>
+            <ul class="check-list">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Side-by-side or stacked 2-pane modes</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Active pane focus outline &amp; instant swap</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Automatic bandwidth throttling on unfocused pane</li>
+            </ul>
+          </div>
+        </div>
+
+        <div id="shot-grid" class="showcase-panel" role="tabpanel">
+          <div class="showcase-stage">
+            <button class="showcase-btn" type="button" aria-label="Zoom 2x2 Tablet Grid screenshot">
+              <img src="assets/split-screen-2x2.png" alt="Tablet 2x2 multi-PC grid showing one focused 60 fps pane and three throttled 12 fps panes." />
+            </button>
+          </div>
+          <div class="showcase-meta">
+            <h3>2×2 Multi-PC Command Grid</h3>
+            <p>Monitor up to four machines simultaneously on tablets and desktops—focused at 60 fps while background panes gently idle at 12 fps.</p>
+            <ul class="check-list">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Interactive focus at 60 fps, background at 12 fps</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Per-pane maximize, swap, and live stats badge</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Shared sticky modifiers &amp; shortcut dispatch</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPARISON -->
+    <section id="compare" class="container section">
+      <div class="section-header">
+        <div class="kicker">Why PocketDesk</div>
+        <h2>Your desk needs no vendor cloud</h2>
+        <p class="section-sub">Most remote desktop tools route your session through third-party relays, lock features behind subscriptions, or track device metadata. PocketDesk keeps everything strictly between the devices you own.</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Capability</th>
+              <th class="pd-col">PocketDesk</th>
+              <th>Typical Cloud Remote Desktop</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Traffic path</td>
+              <td class="pd-col"><span class="yes">Direct P2P</span> (LAN or Tailscale)</td>
+              <td>Often relayed via vendor servers</td>
+            </tr>
+            <tr>
+              <td>Vendor account required</td>
+              <td class="pd-col"><span class="yes">No</span> — zero sign-ups</td>
+              <td><span class="no">Required</span></td>
+            </tr>
+            <tr>
+              <td>Subscription / commercial nag</td>
+              <td class="pd-col"><span class="yes">Free (MIT)</span></td>
+              <td><span class="meh">Paid tiers &amp; session limits</span></td>
+            </tr>
+            <tr>
+              <td>Telemetry &amp; analytics</td>
+              <td class="pd-col"><span class="yes">None</span></td>
+              <td><span class="no">Common</span></td>
+            </tr>
+            <tr>
+              <td>Device authentication</td>
+              <td class="pd-col"><span class="yes">Mutual Ed25519 + DTLS binding</span></td>
+              <td>Account password / vendor SSO</td>
+            </tr>
+            <tr>
+              <td>Remote Wake-on-LAN over VPN</td>
+              <td class="pd-col"><span class="yes">Built-in WoL Proxy &amp; HAOS Add-on</span></td>
+              <td>Rarely supported</td>
+            </tr>
+            <tr>
+              <td>Phone letterbox ergonomics</td>
+              <td class="pd-col"><span class="yes">Adaptive tool panels &amp; dock</span></td>
+              <td>Empty black bars</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SECURITY & ARCHITECTURE -->
+    <section id="security" class="container section">
+      <div class="section-header">
+        <div class="kicker">Security &amp; Architecture</div>
+        <h2>Zero-trust identity on every Wi&#8209;Fi</h2>
+        <p class="section-sub">IP addresses alone are never trusted. Every signaling packet, wake request, and WebRTC media stream is cryptographically pinned to your paired devices.</p>
+      </div>
+
+      <div class="arch-card">
+        <svg viewBox="0 0 920 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="PocketDesk peer-to-peer architecture diagram">
+          <defs>
+            <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#38bdf8" />
+              <stop offset="100%" stop-color="#22c55e" />
+            </linearGradient>
+          </defs>
+          <!-- Outer zero-cloud boundary -->
+          <rect x="10" y="10" width="900" height="200" rx="18" fill="none" stroke="rgba(255,255,255,0.12)" stroke-dasharray="6 6" />
+          <text x="460" y="34" text-anchor="middle" fill="#64748b" font-family="ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="1.4">YOUR PRIVATE NETWORK · ZERO VENDOR CLOUD OR RELAYS</text>
+
+          <!-- Client Box -->
+          <rect x="44" y="64" width="218" height="114" rx="14" fill="#10151e" stroke="rgba(56,189,248,0.5)" stroke-width="1.5" />
+          <text x="153" y="96" text-anchor="middle" fill="#f8fafc" font-family="-apple-system, sans-serif" font-size="15" font-weight="700">PocketDesk Client</text>
+          <text x="153" y="118" text-anchor="middle" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="12">Android · iOS · macOS</text>
+          <text x="153" y="135" text-anchor="middle" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="12">Windows · Linux</text>
+          <rect x="78" y="148" width="150" height="20" rx="10" fill="rgba(56,189,248,0.14)" />
+          <text x="153" y="162" text-anchor="middle" fill="#7dd3fc" font-family="ui-monospace, monospace" font-size="10.5">Keychain / Keystore</text>
+
+          <!-- Center Network Box -->
+          <rect x="336" y="72" width="248" height="98" rx="14" fill="rgba(16,21,30,0.9)" stroke="url(#accentGrad)" stroke-width="1.8" />
+          <text x="460" y="100" text-anchor="middle" fill="#f8fafc" font-family="-apple-system, sans-serif" font-size="13.5" font-weight="700">Direct Encrypted Tunnel</text>
+          <text x="460" y="121" text-anchor="middle" fill="#7dd3fc" font-family="ui-monospace, monospace" font-size="11">TLS 1.3 · TCP 47989 (Signaling)</text>
+          <text x="460" y="139" text-anchor="middle" fill="#4ade80" font-family="ui-monospace, monospace" font-size="11">WebRTC DTLS-SRTP (H.264 / Opus)</text>
+          <text x="460" y="157" text-anchor="middle" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="11">Home LAN mDNS · Tailscale WireGuard</text>
+
+          <!-- Host Box -->
+          <rect x="658" y="64" width="218" height="114" rx="14" fill="#10151e" stroke="rgba(34,197,94,0.5)" stroke-width="1.5" />
+          <text x="767" y="96" text-anchor="middle" fill="#f8fafc" font-family="-apple-system, sans-serif" font-size="15" font-weight="700">PocketDesk Host</text>
+          <text x="767" y="118" text-anchor="middle" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="12">pd-agent (Rust Workspace)</text>
+          <text x="767" y="135" text-anchor="middle" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="12">Windows · macOS · Linux</text>
+          <rect x="688" y="148" width="158" height="20" rx="10" fill="rgba(34,197,94,0.14)" />
+          <text x="767" y="162" text-anchor="middle" fill="#86efac" font-family="ui-monospace, monospace" font-size="10.5">0700/0600 Atomic Store</text>
+
+          <!-- Connectors -->
+          <line x1="262" y1="121" x2="334" y2="121" stroke="#38bdf8" stroke-width="2" />
+          <polygon points="330,116 338,121 330,126" fill="#38bdf8" />
+          <line x1="584" y1="121" x2="656" y2="121" stroke="#22c55e" stroke-width="2" />
+          <polygon points="652,116 660,121 652,126" fill="#22c55e" />
+
+          <!-- Bottom annotation -->
+          <text x="460" y="196" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.5">Ed25519 pins tls_fp + SDP DTLS fingerprint · Replay-protected WakeRequest (PD-WOL-V1) · SHA-256 file transfers</text>
+        </svg>
+      </div>
+
+      <div class="steps-grid">
+        <div class="card">
+          <div class="step-num">1</div>
+          <h3>Install the Host Agent</h3>
+          <p>Run the one-stop setup script on your Windows, macOS, or Linux PC to install <code>pd-agent</code>, Tailscale, firewall rules, and boot auto-start.</p>
+        </div>
+        <div class="card">
+          <div class="step-num">2</div>
+          <h3>Pair Once, Pin Keys</h3>
+          <p>Scan the QR code, enter the zero-camera <strong>6-digit Quick Code</strong>, or paste the JSON payload. Both devices pin Ed25519 identities locally.</p>
+        </div>
+        <div class="card">
+          <div class="step-num">3</div>
+          <h3>Connect &amp; Wake Anywhere</h3>
+          <p>PocketDesk routes over LAN first and falls back to Tailscale automatically. Add a WoL proxy (or Home Assistant add-on) for remote power-on.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="container section">
+      <div class="section-header center">
+        <div class="kicker">Capabilities</div>
+        <h2>Engineered for daily remote work</h2>
+        <p class="section-sub">Fast native Rust host agent paired with a single dark-glass Flutter client across phones, tablets, foldables, and desktops.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="card">
+          <div class="icon-box">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>
+          </div>
+          <h3>Hardware-Backed H.264 &amp; Opus</h3>
+          <p>Probes VideoToolbox, MediaFoundation, VAAPI, and NVENC with OpenH264 software fallback, Opus audio, mute toggle, and adaptive quality presets.</p>
+        </div>
+        <div class="card">
+          <div class="icon-box">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4"/></svg>
+          </div>
+          <h3>Dark-Screen Capture &amp; Wake</h3>
+          <p>macOS hosts spin up a private <code>CGVirtualDisplay</code> when external monitors sleep—keeping the physical screen dark while exposing Wake, Sleep &amp; Keep Awake controls.</p>
+        </div>
+        <div class="card">
+          <div class="icon-box">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18.36 6.64a9 9 0 1 1-12.73 0"/><line x1="12" y1="2" x2="12" y2="12"/></svg>
+          </div>
+          <h3>Multi-MAC WoL Proxy &amp; HAOS</h3>
+          <p>Signed dual-broadcast Wake-on-LAN across every recorded MAC. One-command proxy script or prebuilt multi-arch Home Assistant OS add-on.</p>
+        </div>
+        <div class="card">
+          <div class="icon-box">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+          </div>
+          <h3>Movable Dock &amp; Profiles</h3>
+          <p>Edge-snapping dock with shortcut recorder, host app launcher icons, per-app auto-switching profiles, JSON import/export, and floating overlay fallback.</p>
+        </div>
+        <div class="card">
+          <div class="icon-box">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 18h.01M7 21h10a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2z"/></svg>
+          </div>
+          <h3>Precision Input &amp; Recovery</h3>
+          <p>Trackpad &amp; Direct Touch modes, mouse wheel scrolling, sticky modifiers, voice dictation, dual-layer lock-screen typing, and instant resume keyframe recovery.</p>
+        </div>
+        <div class="card">
+          <div class="icon-box">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
+          </div>
+          <h3>Diagnostics, Versions &amp; Safety</h3>
+          <p>Clear <code>vX.Y.Z</code> host/client badges, in-app <strong>Logs &amp; Diagnostics</strong> viewer, <code>view-logs.sh</code>, SHA-256 file transfers, and confirmed power commands.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ONE-STOP SETUP -->
+    <section id="setup" class="container section">
+      <div class="section-header">
+        <div class="kicker">2-Minute Setup</div>
+        <h2>Install once, pair once</h2>
+        <p class="section-sub">One-stop scripts configure <code>pd-agent</code>, Tailscale, firewall rules, and boot auto-start cleanly on every platform.</p>
+      </div>
+
+      <div class="setup-card">
+        <div id="setup-tabs" class="pill-tabs" role="tablist" aria-label="Setup platform">
+          <button class="pill-tab" role="tab" aria-selected="true" aria-controls="setup-win" tabindex="0">Windows 10/11</button>
+          <button class="pill-tab" role="tab" aria-selected="false" aria-controls="setup-mac" tabindex="-1">macOS</button>
+          <button class="pill-tab" role="tab" aria-selected="false" aria-controls="setup-linux" tabindex="-1">Linux</button>
+          <button class="pill-tab" role="tab" aria-selected="false" aria-controls="setup-proxy" tabindex="-1">WoL Proxy / HAOS</button>
+          <button class="pill-tab" role="tab" aria-selected="false" aria-controls="setup-ios" tabindex="-1">iOS ($0 Sideload)</button>
+        </div>
+
+        <div id="setup-win" class="setup-panel active" role="tabpanel">
+          <p>Run in <strong>PowerShell</strong> to install Tailscale, <code>pd-agent.exe</code>, firewall rules (TCP <code>47989</code> + UDP), and/or the desktop client:</p>
+          <div class="code-wrap">
+            <code id="cmd-win">irm https://raw.githubusercontent.com/swansong77/pocketdesk/main/scripts/setup-windows.ps1 | iex</code>
+            <button class="copy-btn" type="button" data-copy="cmd-win">Copy</button>
+          </div>
+          <p>Start hosting and show your pairing QR (or use <code>--tray</code> / <code>--install-service</code> for lock-screen &amp; UAC access):</p>
+          <div class="code-wrap">
+            <code id="cmd-win-run">pd-agent --setup-check --serve --print-qr</code>
+            <button class="copy-btn" type="button" data-copy="cmd-win-run">Copy</button>
+          </div>
+        </div>
+
+        <div id="setup-mac" class="setup-panel" role="tabpanel">
+          <p>Run in Terminal to install/link Tailscale CLI, <code>PocketDesk Host.app</code>, and/or <code>PocketDesk.app</code>:</p>
+          <div class="code-wrap">
+            <code id="cmd-mac">curl -fsSL https://raw.githubusercontent.com/swansong77/pocketdesk/main/scripts/setup.sh | bash</code>
+            <button class="copy-btn" type="button" data-copy="cmd-mac">Copy</button>
+          </div>
+          <p>Start hosting and verify Screen Recording, Accessibility, and Local Network permissions:</p>
+          <div class="code-wrap">
+            <code id="cmd-mac-run">pd-agent --setup-check --serve --print-qr</code>
+            <button class="copy-btn" type="button" data-copy="cmd-mac-run">Copy</button>
+          </div>
+          <p class="note">Supports macOS 12.0+ Monterey through current releases (Intel &amp; Apple Silicon).</p>
+        </div>
+
+        <div id="setup-linux" class="setup-panel" role="tabpanel">
+          <p>Configures Tailscale, <code>pd-agent</code>, <code>/dev/uinput</code> virtual input rules, <code>ufw</code>/<code>firewalld</code>, and desktop client:</p>
+          <div class="code-wrap">
+            <code id="cmd-linux">curl -fsSL https://raw.githubusercontent.com/swansong77/pocketdesk/main/scripts/setup.sh | bash -s -- --role both --firewall</code>
+            <button class="copy-btn" type="button" data-copy="cmd-linux">Copy</button>
+          </div>
+          <p>Verify display, input access, Tailscale, and print your pairing QR:</p>
+          <div class="code-wrap">
+            <code id="cmd-linux-run">pd-agent --setup-check --serve --print-qr</code>
+            <button class="copy-btn" type="button" data-copy="cmd-linux-run">Copy</button>
+          </div>
+        </div>
+
+        <div id="setup-proxy" class="setup-panel" role="tabpanel">
+          <p>Deploy an always-on Wake-on-LAN proxy on a Raspberry Pi, Linux mini PC, or Mac so you can wake sleeping desktops over Tailscale:</p>
+          <div class="code-wrap">
+            <code id="cmd-proxy">curl -fsSL https://raw.githubusercontent.com/swansong77/pocketdesk/main/scripts/deploy-wake-proxy.sh | bash -s -- --firewall</code>
+            <button class="copy-btn" type="button" data-copy="cmd-proxy">Copy</button>
+          </div>
+          <p class="note"><strong>Home Assistant OS?</strong> Add <code>https://github.com/swansong77/pocketdesk</code> in <em>Settings → Add-ons → Add-on Store → Repositories</em> and install <strong>PocketDesk WoL Proxy</strong> (prebuilt <code>aarch64</code> / <code>amd64</code> images). See the <a href="https://github.com/swansong77/pocketdesk/blob/main/docs/setup/home-assistant.md">Home Assistant Guide</a>.</p>
+        </div>
+
+        <div id="setup-ios" class="setup-panel" role="tabpanel">
+          <p>Install PocketDesk on iPhone/iPad with a <strong>free Apple ID</strong> ($0 — no $99/yr developer account):</p>
+          <ul class="check-list" style="margin:12px 0 14px;">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span><strong>AltStore Classic (Recommended):</strong> Zero VPN conflict with Tailscale. Refreshes over home Wi-Fi when your Mac runs <code>AltServer.app</code>.</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span><strong>SideStore 0.7.0-alpha + WireGuard:</strong> Refreshes anywhere with internet (enable <em>EMProxy</em> and export WireGuard config — <code>LocalDevVPN</code>/<code>StosVPN</code> were removed from the App Store).</span></li>
+          </ul>
+          <p class="note">Always install via AltServer/AltStore/SideStore/Sideloadly rather than opening the unsigned <code>.ipa</code> directly in Files or Safari. Full steps: <a href="https://github.com/swansong77/pocketdesk/blob/main/docs/setup/ios.md">iOS Setup Guide</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOWNLOADS -->
+    <section id="downloads" class="container section">
+      <div class="section-header">
+        <div class="kicker">Downloads</div>
+        <h2>Prebuilt binaries for every platform</h2>
+        <p class="section-sub">Signed host builds and clients are built cleanly in GitHub Actions and published with SHA-256 checksums.</p>
+      </div>
+
+      <div class="release-bar">
+        <div class="release-bar-left">
+          <span class="eyebrow"><span class="status-dot"></span> Latest Release: <strong id="latest-version">v0.1.29</strong></span>
+          <span style="color:var(--muted); font-size:0.88rem;">Includes <code>SHA256SUMS.txt</code> verification manifest</span>
+        </div>
+        <a class="btn btn-sm" href="https://github.com/swansong77/pocketdesk/releases/latest">View Release Notes</a>
+      </div>
+
+      <div class="dl-group-title">Client Apps</div>
+      <div class="dl-grid">
+        <div class="dl-card" data-asset="pocketdesk-client-android.apk">
+          <div>
+            <strong>Android</strong>
+            <p class="dl-meta">Phones, tablets &amp; foldables</p>
+            <div class="dl-file">pocketdesk-client-android.apk</div>
+            <span class="dl-size">~98 MB</span>
+          </div>
+          <a class="btn" href="https://github.com/swansong77/pocketdesk/releases/latest/download/pocketdesk-client-android.apk">Download APK</a>
+        </div>
+        <div class="dl-card" data-asset="pocketdesk-client-ios-unsigned.ipa">
+          <div>
+            <strong>iOS / iPadOS ($0)</strong>
+            <p class="dl-meta">iOS 15.5+ · AltStore / SideStore</p>
+            <div class="dl-file">pocketdesk-client-ios-unsigned.ipa</div>
+            <span class="dl-size">~19 MB</span>
+          </div>
+          <a class="btn" href="https://github.com/swansong77/pocketdesk/releases/latest/download/pocketdesk-client-ios-unsigned.ipa">Download IPA</a>
+        </div>
+        <div class="dl-card" data-asset="pocketdesk-client-macos.zip">
+          <div>
+            <strong>macOS Client</strong>
+            <p class="dl-meta">macOS 12.0+ Intel &amp; Apple Silicon</p>
+            <div class="dl-file">pocketdesk-client-macos.zip</div>
+            <span class="dl-size">~33 MB</span>
+          </div>
+          <a class="btn" href="https://github.com/swansong77/pocketdesk/releases/latest/download/pocketdesk-client-macos.zip">Download ZIP</a>
+        </div>
+        <div class="dl-card" data-asset="pocketdesk-client-windows-x86_64.zip">
+          <div>
+            <strong>Windows Client</strong>
+            <p class="dl-meta">Windows 10/11 (x64)</p>
+            <div class="dl-file">pocketdesk-client-windows-x86_64.zip</div>
+            <span class="dl-size">~20 MB</span>
+          </div>
+          <a class="btn" href="https://github.com/swansong77/pocketdesk/releases/latest/download/pocketdesk-client-windows-x86_64.zip">Download ZIP</a>
+        </div>
+        <div class="dl-card" data-asset="pocketdesk-client-linux-x86_64.tar.gz">
+          <div>
+            <strong>Linux Client</strong>
+            <p class="dl-meta">Linux desktop (x86_64)</p>
+            <div class="dl-file">pocketdesk-client-linux-x86_64.tar.gz</div>
+            <span class="dl-size">~18 MB</span>
+          </div>
+          <a class="btn" href="https://github.com/swansong77/pocketdesk/releases/latest/download/pocketdesk-client-linux-x86_64.tar.gz">Download TAR.GZ</a>
+        </div>
+      </div>
+
+      <div class="dl-group-title">Host Agents &amp; WoL Proxies</div>
+      <div class="dl-grid">
+        <div class="dl-card" data-asset="pocketdesk-host-windows-x86_64.zip">
+          <div>
+            <strong>Windows Host</strong>
+            <p class="dl-meta">DXGI · Tray &amp; Service modes</p>
+            <div class="dl-file">pocketdesk-host-windows-x86_64.zip</div>
+            <span class="dl-size">~6.9 MB</span>
+          </div>
+          <a class="btn" href="https://github.com/swansong77/pocketdesk/releases/latest/download/pocketdesk-host-windows-x86_64.zip">Download ZIP</a>
+        </div>
+        <div class="dl-card" data-asset="pocketdesk-host-macos-arm64.tar.gz">
+          <div>
+            <strong>macOS Host</strong>
+            <p class="dl-meta">Apple Silicon · VideoToolbox</p>
+            <div class="dl-file">pocketdesk-host-macos-arm64.tar.gz</div>
+            <span class="dl-size">~6.8 MB</span>
+          </div>
+          <a class="btn" href="https://github.com/swansong77/pocketdesk/releases/latest/download/pocketdesk-host-macos-arm64.tar.gz">Download TAR.GZ</a>
+        </div>
+        <div class="dl-card" data-asset="pocketdesk-host-linux-x86_64.tar.gz">
+          <div>
+            <strong>Linux Host / Proxy</strong>
+            <p class="dl-meta">X11/Wayland &amp; headless WoL</p>
+            <div class="dl-file">pocketdesk-host-linux-x86_64.tar.gz</div>
+            <span class="dl-size">~7.2 MB</span>
+          </div>
+          <a class="btn" href="https://github.com/swansong77/pocketdesk/releases/latest/download/pocketdesk-host-linux-x86_64.tar.gz">Download TAR.GZ</a>
+        </div>
+      </div>
+
+      <div class="checksum-box">
+        <h3>Verify Downloads with SHA-256</h3>
+        <p>Download <a href="https://github.com/swansong77/pocketdesk/releases/latest/download/SHA256SUMS.txt">SHA256SUMS.txt</a> into the same folder as your release files and run:</p>
+        <div class="code-wrap" style="margin-bottom:0;">
+          <code id="cmd-sha">shasum -a 256 -c SHA256SUMS.txt --ignore-missing</code>
+          <button class="copy-btn" type="button" data-copy="cmd-sha">Copy</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="container section">
+      <div class="section-header">
+        <div class="kicker">FAQ</div>
+        <h2>Common questions</h2>
+      </div>
+
+      <div class="faq-list">
+        <details>
+          <summary>Do I need an account, subscription, or cloud server?</summary>
+          <p>No. PocketDesk is open source under the MIT License with zero vendor relays, zero accounts, zero telemetry, and no STUN/TURN servers. All traffic stays directly between your paired devices over your home LAN or your own Tailscale tailnet.</p>
+        </details>
+        <details>
+          <summary>How do I wake a sleeping PC when I am away from home?</summary>
+          <p>Wake-on-LAN magic packets are Layer-2 LAN broadcasts that cannot cross routed VPN tunnels directly. Run one always-on home device (Raspberry Pi, Home Assistant OS add-on, Linux mini PC, or spare Mac/PC) as a paired WoL Proxy. PocketDesk sends an Ed25519-signed, replay-protected <code>WakeRequest</code> over Tailscale, and the proxy broadcasts magic packets locally.</p>
+        </details>
+        <details>
+          <summary>How does free ($0) iOS installation work?</summary>
+          <p>Because iOS never installs unsigned <code>.ipa</code> files directly from Files or Safari, sideload <code>pocketdesk-client-ios-unsigned.ipa</code> with <strong>AltStore Classic</strong> (recommended when using Tailscale — zero VPN conflict) or <strong>SideStore 0.7.0-alpha + WireGuard</strong> (since <code>LocalDevVPN</code> and <code>StosVPN</code> were removed from the App Store). PocketDesk <code>v0.1.29+</code> ships cleaned framework permissions and stripped stale signatures for reliable signing.</p>
+        </details>
+        <details>
+          <summary>Why does macOS show a Gatekeeper warning on downloaded PocketDesk.app?</summary>
+          <p>Prebuilt macOS clients are ad-hoc signed rather than notarized with a paid Apple Developer ID. After extracting <code>PocketDesk.app</code> into <code>/Applications</code>, run <code>xattr -dr com.apple.quarantine /Applications/PocketDesk.app</code> (or right-click → Open) once.</p>
+        </details>
+        <details>
+          <summary>Can I control a Mac when its external monitor is asleep or off?</summary>
+          <p>Yes. When external HDMI/DP monitors sleep, the macOS host automatically starts a private <code>CGVirtualDisplay</code> so your remote session continues while the physical monitor stays dark. Tap the sun icon or <em>Menu → Host Special Commands → Wake Display</em> whenever you want to wake it.</p>
+        </details>
+        <details>
+          <summary>How do I inspect logs or report a bug?</summary>
+          <p>Inside any PocketDesk client, open <em>Settings → Logs &amp; Diagnostics</em> (or <em>About, Legal &amp; Support → Copy Diagnostics Summary</em>). On hosts, run <code>./scripts/view-logs.sh</code> (or open the Home Assistant Add-on Log tab). File issues on <a href="https://github.com/swansong77/pocketdesk/issues">GitHub Issues</a>.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="container section-tight">
+      <div class="cta-band">
+        <div>
+          <h2>Ready to own your remote desktop?</h2>
+          <p>Set up your first PC in two minutes with zero accounts, zero relays, and full source transparency.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary btn-lg" href="#downloads">Download PocketDesk</a>
+          <a class="btn btn-lg" href="https://github.com/swansong77/pocketdesk">View on GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a class="brand" href="#top">
+            <img src="assets/icon.png" width="30" height="30" alt="" />
+            <span>PocketDesk</span>
+          </a>
+          <p>Private, zero-backend, cross-platform remote desktop for Windows, macOS, Linux, Android, and iOS.</p>
+        </div>
+        <div class="footer-links">
+          <a href="privacy.html">Privacy</a>
+          <a href="https://github.com/swansong77/pocketdesk/blob/main/docs/getting-started.md">Docs</a>
+          <a href="https://github.com/swansong77/pocketdesk/blob/main/SECURITY.md">Security Policy</a>
+          <a href="https://github.com/swansong77/pocketdesk/blob/main/docs/CHANGELOG.md">Changelog</a>
+          <a href="https://github.com/swansong77/pocketdesk/blob/main/LICENSE">MIT License</a>
+          <a href="https://github.com/swansong77/pocketdesk/releases">Releases</a>
+          <a href="https://github.com/swansong77/pocketdesk/issues">Issues</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>MIT License · Open Source</span>
+        <span>This website uses zero cookies, trackers, or analytics.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox modal -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview">
+    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close preview">&times;</button>
+    <div class="lightbox-inner">
+      <img id="lightbox-img" src="" alt="" />
+      <div id="lightbox-caption" class="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
