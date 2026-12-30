@@ -23,7 +23,7 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header">
+  <header class="site-header has-mobile-nav">
     <div class="container nav-bar">
       <a class="brand" href="#top">
         <img src="assets/icon.png" width="34" height="34" alt="PocketDesk logo" />
@@ -120,18 +120,19 @@
 
       <div class="showcase-shell">
         <div id="showcase-tabs" class="pill-tabs" role="tablist" aria-label="App screenshots">
-          <button class="pill-tab" role="tab" aria-selected="true" aria-controls="shot-portrait" tabindex="0">Phone Letterbox</button>
-          <button class="pill-tab" role="tab" aria-selected="false" aria-controls="shot-home" tabindex="-1">Home &amp; Wake</button>
-          <button class="pill-tab" role="tab" aria-selected="false" aria-controls="shot-landscape" tabindex="-1">Landscape Pillar-Box</button>
-          <button class="pill-tab" role="tab" aria-selected="false" aria-controls="shot-foldable" tabindex="-1">Foldable Dual-PC</button>
-          <button class="pill-tab" role="tab" aria-selected="false" aria-controls="shot-grid" tabindex="-1">2×2 Tablet Grid</button>
+          <button id="tab-portrait" class="pill-tab" role="tab" aria-selected="true" aria-controls="shot-portrait" tabindex="0">Phone Letterbox</button>
+          <button id="tab-home" class="pill-tab" role="tab" aria-selected="false" aria-controls="shot-home" tabindex="-1">Home &amp; Wake</button>
+          <button id="tab-landscape" class="pill-tab" role="tab" aria-selected="false" aria-controls="shot-landscape" tabindex="-1">Landscape Pillar-Box</button>
+          <button id="tab-foldable" class="pill-tab" role="tab" aria-selected="false" aria-controls="shot-foldable" tabindex="-1">Foldable Dual-PC</button>
+          <button id="tab-grid" class="pill-tab" role="tab" aria-selected="false" aria-controls="shot-grid" tabindex="-1">2×2 Tablet Grid</button>
         </div>
 
-        <div id="shot-portrait" class="showcase-panel active" role="tabpanel">
+        <div id="shot-portrait" class="showcase-panel active" role="tabpanel" aria-labelledby="tab-portrait">
           <div class="showcase-stage">
             <button class="showcase-btn" type="button" aria-label="Zoom Phone Letterbox screenshot">
               <img src="assets/session-portrait.png" alt="Portrait phone remote session with desktop video on top, trackpad, scroll strip, shortcut grid, media controls, zoom slider, and floating dock." />
             </button>
+            <span class="showcase-hint">Click to expand · 1 / 5</span>
           </div>
           <div class="showcase-meta">
             <h3>Smart Letterbox Panels</h3>
@@ -144,11 +145,12 @@
           </div>
         </div>
 
-        <div id="shot-home" class="showcase-panel" role="tabpanel">
+        <div id="shot-home" class="showcase-panel" role="tabpanel" aria-labelledby="tab-home">
           <div class="showcase-stage">
             <button class="showcase-btn" type="button" aria-label="Zoom Home screen screenshot">
               <img src="assets/home-screen.png" alt="PocketDesk Home screen listing paired Windows, Linux, and macOS PCs across LAN and Tailscale with Wake PC status." />
             </button>
+            <span class="showcase-hint">Click to expand · 2 / 5</span>
           </div>
           <div class="showcase-meta">
             <h3>Unified LAN &amp; Tailscale Home</h3>
@@ -161,11 +163,12 @@
           </div>
         </div>
 
-        <div id="shot-landscape" class="showcase-panel" role="tabpanel">
+        <div id="shot-landscape" class="showcase-panel" role="tabpanel" aria-labelledby="tab-landscape">
           <div class="showcase-stage">
             <button class="showcase-btn" type="button" aria-label="Zoom Landscape screenshot">
               <img src="assets/session-landscape.png" alt="Landscape remote session with pillar-box side trackpad, vertical scroll strip, shortcut grid, and bottom floating dock." />
             </button>
+            <span class="showcase-hint">Click to expand · 3 / 5</span>
           </div>
           <div class="showcase-meta">
             <h3>Landscape Pillar-Box Layout</h3>
@@ -178,11 +181,12 @@
           </div>
         </div>
 
-        <div id="shot-foldable" class="showcase-panel" role="tabpanel">
+        <div id="shot-foldable" class="showcase-panel" role="tabpanel" aria-labelledby="tab-foldable">
           <div class="showcase-stage">
             <button class="showcase-btn" type="button" aria-label="Zoom Foldable Dual-PC screenshot">
               <img src="assets/foldable-split.png" alt="Foldable screen displaying two remote PCs side by side with active focus highlight." />
             </button>
+            <span class="showcase-hint">Click to expand · 4 / 5</span>
           </div>
           <div class="showcase-meta">
             <h3>Foldable Dual-PC Split</h3>
@@ -195,11 +199,12 @@
           </div>
         </div>
 
-        <div id="shot-grid" class="showcase-panel" role="tabpanel">
+        <div id="shot-grid" class="showcase-panel" role="tabpanel" aria-labelledby="tab-grid">
           <div class="showcase-stage">
             <button class="showcase-btn" type="button" aria-label="Zoom 2x2 Tablet Grid screenshot">
               <img src="assets/split-screen-2x2.png" alt="Tablet 2x2 multi-PC grid showing one focused 60 fps pane and three throttled 12 fps panes." />
             </button>
+            <span class="showcase-hint">Click to expand · 5 / 5</span>
           </div>
           <div class="showcase-meta">
             <h3>2×2 Multi-PC Command Grid</h3>
@@ -222,6 +227,7 @@
         <p class="section-sub">Most remote desktop tools route your session through third-party relays, lock features behind subscriptions, or track device metadata. PocketDesk keeps everything strictly between the devices you own.</p>
       </div>
 
+      <p class="table-scroll-hint">Swipe horizontally to compare &rarr;</p>
       <div class="table-wrap">
         <table>
           <thead>
@@ -409,63 +415,63 @@
 
       <div class="setup-card">
         <div id="setup-tabs" class="pill-tabs" role="tablist" aria-label="Setup platform">
-          <button class="pill-tab" role="tab" aria-selected="true" aria-controls="setup-win" tabindex="0">Windows 10/11</button>
-          <button class="pill-tab" role="tab" aria-selected="false" aria-controls="setup-mac" tabindex="-1">macOS</button>
-          <button class="pill-tab" role="tab" aria-selected="false" aria-controls="setup-linux" tabindex="-1">Linux</button>
-          <button class="pill-tab" role="tab" aria-selected="false" aria-controls="setup-proxy" tabindex="-1">WoL Proxy / HAOS</button>
-          <button class="pill-tab" role="tab" aria-selected="false" aria-controls="setup-ios" tabindex="-1">iOS ($0 Sideload)</button>
+          <button id="tab-setup-win" class="pill-tab" role="tab" aria-selected="true" aria-controls="setup-win" tabindex="0">Windows 10/11</button>
+          <button id="tab-setup-mac" class="pill-tab" role="tab" aria-selected="false" aria-controls="setup-mac" tabindex="-1">macOS</button>
+          <button id="tab-setup-linux" class="pill-tab" role="tab" aria-selected="false" aria-controls="setup-linux" tabindex="-1">Linux</button>
+          <button id="tab-setup-proxy" class="pill-tab" role="tab" aria-selected="false" aria-controls="setup-proxy" tabindex="-1">WoL Proxy / HAOS</button>
+          <button id="tab-setup-ios" class="pill-tab" role="tab" aria-selected="false" aria-controls="setup-ios" tabindex="-1">iOS ($0 Sideload)</button>
         </div>
 
-        <div id="setup-win" class="setup-panel active" role="tabpanel">
+        <div id="setup-win" class="setup-panel active" role="tabpanel" aria-labelledby="tab-setup-win">
           <p>Run in <strong>PowerShell</strong> to install Tailscale, <code>pd-agent.exe</code>, firewall rules (TCP <code>47989</code> + UDP), and/or the desktop client:</p>
-          <div class="code-wrap">
-            <code id="cmd-win">irm https://raw.githubusercontent.com/swansong77/pocketdesk/main/scripts/setup-windows.ps1 | iex</code>
+          <div class="code-block">
+            <pre><code id="cmd-win">irm https://raw.githubusercontent.com/swansong77/pocketdesk/main/scripts/setup-windows.ps1 | iex</code></pre>
             <button class="copy-btn" type="button" data-copy="cmd-win">Copy</button>
           </div>
           <p>Start hosting and show your pairing QR (or use <code>--tray</code> / <code>--install-service</code> for lock-screen &amp; UAC access):</p>
-          <div class="code-wrap">
-            <code id="cmd-win-run">pd-agent --setup-check --serve --print-qr</code>
+          <div class="code-block">
+            <pre><code id="cmd-win-run">pd-agent --setup-check --serve --print-qr</code></pre>
             <button class="copy-btn" type="button" data-copy="cmd-win-run">Copy</button>
           </div>
         </div>
 
-        <div id="setup-mac" class="setup-panel" role="tabpanel">
+        <div id="setup-mac" class="setup-panel" role="tabpanel" aria-labelledby="tab-setup-mac">
           <p>Run in Terminal to install/link Tailscale CLI, <code>PocketDesk Host.app</code>, and/or <code>PocketDesk.app</code>:</p>
-          <div class="code-wrap">
-            <code id="cmd-mac">curl -fsSL https://raw.githubusercontent.com/swansong77/pocketdesk/main/scripts/setup.sh | bash</code>
+          <div class="code-block">
+            <pre><code id="cmd-mac">curl -fsSL https://raw.githubusercontent.com/swansong77/pocketdesk/main/scripts/setup.sh | bash</code></pre>
             <button class="copy-btn" type="button" data-copy="cmd-mac">Copy</button>
           </div>
           <p>Start hosting and verify Screen Recording, Accessibility, and Local Network permissions:</p>
-          <div class="code-wrap">
-            <code id="cmd-mac-run">pd-agent --setup-check --serve --print-qr</code>
+          <div class="code-block">
+            <pre><code id="cmd-mac-run">pd-agent --setup-check --serve --print-qr</code></pre>
             <button class="copy-btn" type="button" data-copy="cmd-mac-run">Copy</button>
           </div>
           <p class="note">Supports macOS 12.0+ Monterey through current releases (Intel &amp; Apple Silicon).</p>
         </div>
 
-        <div id="setup-linux" class="setup-panel" role="tabpanel">
+        <div id="setup-linux" class="setup-panel" role="tabpanel" aria-labelledby="tab-setup-linux">
           <p>Configures Tailscale, <code>pd-agent</code>, <code>/dev/uinput</code> virtual input rules, <code>ufw</code>/<code>firewalld</code>, and desktop client:</p>
-          <div class="code-wrap">
-            <code id="cmd-linux">curl -fsSL https://raw.githubusercontent.com/swansong77/pocketdesk/main/scripts/setup.sh | bash -s -- --role both --firewall</code>
+          <div class="code-block">
+            <pre><code id="cmd-linux">curl -fsSL https://raw.githubusercontent.com/swansong77/pocketdesk/main/scripts/setup.sh | bash -s -- --role both --firewall</code></pre>
             <button class="copy-btn" type="button" data-copy="cmd-linux">Copy</button>
           </div>
           <p>Verify display, input access, Tailscale, and print your pairing QR:</p>
-          <div class="code-wrap">
-            <code id="cmd-linux-run">pd-agent --setup-check --serve --print-qr</code>
+          <div class="code-block">
+            <pre><code id="cmd-linux-run">pd-agent --setup-check --serve --print-qr</code></pre>
             <button class="copy-btn" type="button" data-copy="cmd-linux-run">Copy</button>
           </div>
         </div>
 
-        <div id="setup-proxy" class="setup-panel" role="tabpanel">
+        <div id="setup-proxy" class="setup-panel" role="tabpanel" aria-labelledby="tab-setup-proxy">
           <p>Deploy an always-on Wake-on-LAN proxy on a Raspberry Pi, Linux mini PC, or Mac so you can wake sleeping desktops over Tailscale:</p>
-          <div class="code-wrap">
-            <code id="cmd-proxy">curl -fsSL https://raw.githubusercontent.com/swansong77/pocketdesk/main/scripts/deploy-wake-proxy.sh | bash -s -- --firewall</code>
+          <div class="code-block">
+            <pre><code id="cmd-proxy">curl -fsSL https://raw.githubusercontent.com/swansong77/pocketdesk/main/scripts/deploy-wake-proxy.sh | bash -s -- --firewall</code></pre>
             <button class="copy-btn" type="button" data-copy="cmd-proxy">Copy</button>
           </div>
           <p class="note"><strong>Home Assistant OS?</strong> Add <code>https://github.com/swansong77/pocketdesk</code> in <em>Settings → Add-ons → Add-on Store → Repositories</em> and install <strong>PocketDesk WoL Proxy</strong> (prebuilt <code>aarch64</code> / <code>amd64</code> images). See the <a href="https://github.com/swansong77/pocketdesk/blob/main/docs/setup/home-assistant.md">Home Assistant Guide</a>.</p>
         </div>
 
-        <div id="setup-ios" class="setup-panel" role="tabpanel">
+        <div id="setup-ios" class="setup-panel" role="tabpanel" aria-labelledby="tab-setup-ios">
           <p>Install PocketDesk on iPhone/iPad with a <strong>free Apple ID</strong> ($0 — no $99/yr developer account):</p>
           <ul class="check-list" style="margin:12px 0 14px;">
             <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span><strong>AltStore Classic (Recommended):</strong> Zero VPN conflict with Tailscale. Refreshes over home Wi-Fi when your Mac runs <code>AltServer.app</code>.</span></li>
@@ -493,7 +499,7 @@
       </div>
 
       <div class="dl-group-title">Client Apps</div>
-      <div class="dl-grid">
+      <div class="dl-grid dl-grid-clients">
         <div class="dl-card" data-asset="pocketdesk-client-android.apk">
           <div>
             <strong>Android</strong>
@@ -542,7 +548,7 @@
       </div>
 
       <div class="dl-group-title">Host Agents &amp; WoL Proxies</div>
-      <div class="dl-grid">
+      <div class="dl-grid dl-grid-hosts">
         <div class="dl-card" data-asset="pocketdesk-host-windows-x86_64.zip">
           <div>
             <strong>Windows Host</strong>
@@ -575,8 +581,8 @@
       <div class="checksum-box">
         <h3>Verify Downloads with SHA-256</h3>
         <p>Download <a href="https://github.com/swansong77/pocketdesk/releases/latest/download/SHA256SUMS.txt">SHA256SUMS.txt</a> into the same folder as your release files and run:</p>
-        <div class="code-wrap" style="margin-bottom:0;">
-          <code id="cmd-sha">shasum -a 256 -c SHA256SUMS.txt --ignore-missing</code>
+        <div class="code-block" style="margin-bottom:0;">
+          <pre><code id="cmd-sha">shasum -a 256 -c SHA256SUMS.txt --ignore-missing</code></pre>
           <button class="copy-btn" type="button" data-copy="cmd-sha">Copy</button>
         </div>
       </div>
@@ -660,13 +666,24 @@
   </footer>
 
   <!-- Lightbox modal -->
-  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview">
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Screenshot preview" tabindex="-1">
     <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close preview">&times;</button>
+    <button id="lightbox-prev" class="lightbox-nav lightbox-prev" type="button" aria-label="Previous screenshot">&#8249;</button>
+    <button id="lightbox-next" class="lightbox-nav lightbox-next" type="button" aria-label="Next screenshot">&#8250;</button>
     <div class="lightbox-inner">
-      <img id="lightbox-img" src="" alt="" />
-      <div id="lightbox-caption" class="lightbox-caption"></div>
+      <img id="lightbox-img" alt="" />
+      <div class="lightbox-meta">
+        <div id="lightbox-caption" class="lightbox-caption"></div>
+        <div id="lightbox-counter" class="lightbox-counter"></div>
+      </div>
     </div>
   </div>
+
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <div id="live-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
 
   <script src="app.js" defer></script>
 </body>
