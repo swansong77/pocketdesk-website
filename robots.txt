@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://swansong77.github.io/pocketdesk-website/sitemap.xml

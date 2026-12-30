@@ -1164,3 +1164,16 @@ details p {
   .site-header:not(.has-mobile-nav) .brand { font-size: 0.96rem; gap: 8px; }
   .site-header:not(.has-mobile-nav) .btn-sm { padding: 7px 10px; font-size: 0.78rem; }
 }
+
+@media print {
+  body { background: #fff !important; color: #111 !important; }
+  .site-header, .back-to-top, .lightbox, .copy-btn, .hero-glow, .mobile-nav, .skip-link { display: none !important; }
+  .card, .dl-card, .setup-card, .showcase-shell, .arch-card, .table-wrap, details {
+    background: #fff !important;
+    border-color: #ccc !important;
+    color: #111 !important;
+    break-inside: avoid;
+  }
+  p, li, td, th, summary, .section-sub, .hero-lead, .dl-meta, .dl-file { color: #222 !important; }
+  a { color: #0b57d0 !important; text-decoration: underline !important; }
+}

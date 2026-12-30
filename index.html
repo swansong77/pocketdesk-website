@@ -11,6 +11,7 @@
   <meta property="og:description" content="Private, zero-backend remote desktop for Windows, macOS, and Linux across home LAN and Tailscale. Open source under MIT." />
   <meta property="og:image" content="https://swansong77.github.io/pocketdesk-website/assets/og-card.png" />
   <meta property="og:url" content="https://swansong77.github.io/pocketdesk-website/" />
+  <link rel="canonical" href="https://swansong77.github.io/pocketdesk-website/" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="PocketDesk — Private Remote Desktop" />
   <meta name="twitter:description" content="Direct device-to-device remote desktop over LAN &amp; Tailscale. Zero cloud, zero telemetry." />
@@ -19,6 +20,24 @@
   <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="apple-touch-icon" href="assets/icon.png" />
   <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "PocketDesk",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Windows, macOS, Linux, Android, iOS",
+    "description": "Open-source, zero-backend remote desktop over LAN and Tailscale with WebRTC streaming, mutual Ed25519 pinning, smart letterbox panels, and remote Wake-on-LAN.",
+    "license": "https://opensource.org/licenses/MIT",
+    "url": "https://swansong77.github.io/pocketdesk-website/",
+    "downloadUrl": "https://github.com/swansong77/pocketdesk/releases/latest",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -58,7 +77,7 @@
     </nav>
   </header>
 
-  <main id="main">
+  <main id="main" tabindex="-1">
     <!-- HERO -->
     <section id="top" class="container hero">
       <div class="hero-copy">
@@ -91,10 +110,10 @@
         <div class="hero-glow"></div>
         <div class="phone-stack">
           <div class="device-frame phone-back">
-            <img src="assets/home-screen.png" alt="" width="390" height="844" />
+            <img src="assets/home-screen.png" alt="" width="412" height="892" decoding="async" />
           </div>
           <div class="device-frame phone-front">
-            <img src="assets/session-portrait.png" alt="" width="390" height="844" />
+            <img src="assets/session-portrait.png" alt="" width="412" height="892" decoding="async" />
           </div>
         </div>
       </div>
@@ -130,7 +149,7 @@
         <div id="shot-portrait" class="showcase-panel active" role="tabpanel" aria-labelledby="tab-portrait">
           <div class="showcase-stage">
             <button class="showcase-btn" type="button" aria-label="Zoom Phone Letterbox screenshot">
-              <img src="assets/session-portrait.png" alt="Portrait phone remote session with desktop video on top, trackpad, scroll strip, shortcut grid, media controls, zoom slider, and floating dock." />
+              <img src="assets/session-portrait.png" width="412" height="892" decoding="async" alt="Portrait phone remote session with desktop video on top, trackpad, scroll strip, shortcut grid, media controls, zoom slider, and floating dock." />
             </button>
             <span class="showcase-hint">Click to expand · 1 / 5</span>
           </div>
@@ -148,7 +167,7 @@
         <div id="shot-home" class="showcase-panel" role="tabpanel" aria-labelledby="tab-home">
           <div class="showcase-stage">
             <button class="showcase-btn" type="button" aria-label="Zoom Home screen screenshot">
-              <img src="assets/home-screen.png" alt="PocketDesk Home screen listing paired Windows, Linux, and macOS PCs across LAN and Tailscale with Wake PC status." />
+              <img src="assets/home-screen.png" width="412" height="892" loading="lazy" decoding="async" alt="PocketDesk Home screen listing paired Windows, Linux, and macOS PCs across LAN and Tailscale with Wake PC status." />
             </button>
             <span class="showcase-hint">Click to expand · 2 / 5</span>
           </div>
@@ -166,7 +185,7 @@
         <div id="shot-landscape" class="showcase-panel" role="tabpanel" aria-labelledby="tab-landscape">
           <div class="showcase-stage">
             <button class="showcase-btn" type="button" aria-label="Zoom Landscape screenshot">
-              <img src="assets/session-landscape.png" alt="Landscape remote session with pillar-box side trackpad, vertical scroll strip, shortcut grid, and bottom floating dock." />
+              <img src="assets/session-landscape.png" width="892" height="412" loading="lazy" decoding="async" alt="Landscape remote session with pillar-box side trackpad, vertical scroll strip, shortcut grid, and bottom floating dock." />
             </button>
             <span class="showcase-hint">Click to expand · 3 / 5</span>
           </div>
@@ -184,7 +203,7 @@
         <div id="shot-foldable" class="showcase-panel" role="tabpanel" aria-labelledby="tab-foldable">
           <div class="showcase-stage">
             <button class="showcase-btn" type="button" aria-label="Zoom Foldable Dual-PC screenshot">
-              <img src="assets/foldable-split.png" alt="Foldable screen displaying two remote PCs side by side with active focus highlight." />
+              <img src="assets/foldable-split.png" width="841" height="701" loading="lazy" decoding="async" alt="Foldable screen displaying two remote PCs side by side with active focus highlight." />
             </button>
             <span class="showcase-hint">Click to expand · 4 / 5</span>
           </div>
@@ -202,7 +221,7 @@
         <div id="shot-grid" class="showcase-panel" role="tabpanel" aria-labelledby="tab-grid">
           <div class="showcase-stage">
             <button class="showcase-btn" type="button" aria-label="Zoom 2x2 Tablet Grid screenshot">
-              <img src="assets/split-screen-2x2.png" alt="Tablet 2x2 multi-PC grid showing one focused 60 fps pane and three throttled 12 fps panes." />
+              <img src="assets/split-screen-2x2.png" width="1180" height="760" loading="lazy" decoding="async" alt="Tablet 2x2 multi-PC grid showing one focused 60 fps pane and three throttled 12 fps panes." />
             </button>
             <span class="showcase-hint">Click to expand · 5 / 5</span>
           </div>
@@ -287,7 +306,7 @@
       </div>
 
       <div class="arch-card">
-        <svg viewBox="0 0 920 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="PocketDesk peer-to-peer architecture diagram">
+        <svg viewBox="0 0 920 236" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="PocketDesk peer-to-peer architecture diagram">
           <defs>
             <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
               <stop offset="0%" stop-color="#38bdf8" />
@@ -295,8 +314,8 @@
             </linearGradient>
           </defs>
           <!-- Outer zero-cloud boundary -->
-          <rect x="10" y="10" width="900" height="200" rx="18" fill="none" stroke="rgba(255,255,255,0.12)" stroke-dasharray="6 6" />
-          <text x="460" y="34" text-anchor="middle" fill="#64748b" font-family="ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="1.4">YOUR PRIVATE NETWORK · ZERO VENDOR CLOUD OR RELAYS</text>
+          <rect x="10" y="10" width="900" height="216" rx="18" fill="none" stroke="rgba(255,255,255,0.14)" stroke-dasharray="6 6" />
+          <text x="460" y="36" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="1.4">YOUR PRIVATE NETWORK · ZERO VENDOR CLOUD OR RELAYS</text>
 
           <!-- Client Box -->
           <rect x="44" y="64" width="218" height="114" rx="14" fill="#10151e" stroke="rgba(56,189,248,0.5)" stroke-width="1.5" />
@@ -328,7 +347,7 @@
           <polygon points="652,116 660,121 652,126" fill="#22c55e" />
 
           <!-- Bottom annotation -->
-          <text x="460" y="196" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.5">Ed25519 pins tls_fp + SDP DTLS fingerprint · Replay-protected WakeRequest (PD-WOL-V1) · SHA-256 file transfers</text>
+          <text x="460" y="206" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.5">Ed25519 pins tls_fp + SDP DTLS fingerprint · Replay-protected WakeRequest (PD-WOL-V1) · SHA-256 file transfers</text>
         </svg>
       </div>
 
