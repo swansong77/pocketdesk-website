@@ -363,7 +363,7 @@
         // ignore storage restrictions
       }
     } catch {
-      // Static v0.1.30 fallback remains intact offline or if rate-limited.
+      // Static v0.1.31 fallback remains intact offline or if rate-limited.
     }
   }
 
